@@ -1,0 +1,30 @@
+# Environment variables — секреты не должны попадать в репозиторий
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
